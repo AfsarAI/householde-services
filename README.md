@@ -1,7 +1,7 @@
 # 🏠 A-Z Household Services  
 ### A Flask-Based Multi-User Household Services Platform
 
-A comprehensive **web application** connecting customers with skilled professionals for various household needs — developed as part of the **Modern Application Development (MAD-1)** course at **IIT Madras**.
+A comprehensive **web application** connecting customers with skilled professionals for various household needs — developed as part of the **Modern Application Development (MAD-1)** course at **IIT Madras BS Degree**.
 
 ---
 
